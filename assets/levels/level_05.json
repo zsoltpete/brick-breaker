@@ -1,0 +1,34 @@
+{
+  "id": 5,
+  "backgroundId": 4,
+  "bricks": [
+    { "row": 0, "col": 1, "health": 1 },
+    { "row": 0, "col": 2, "health": 1 },
+    { "row": 0, "col": 3, "health": 1, "powerUp": "multiBall" },
+    { "row": 0, "col": 5, "health": 1 },
+    { "row": 0, "col": 6, "health": 1 },
+    { "row": 0, "col": 7, "health": 1 },
+
+    { "row": 1, "col": 1, "health": 1 },
+    { "row": 1, "col": 4, "health": 1, "powerUp": "multiBall" },
+
+    { "row": 2, "col": 1, "health": 1 },
+    { "row": 2, "col": 2, "health": 1 },
+    { "row": 2, "col": 3, "health": 1 },
+    { "row": 2, "col": 5, "health": 1, "powerUp": "tripleBall" },
+    { "row": 2, "col": 6, "health": 1 },
+    { "row": 2, "col": 7, "health": 1 },
+
+    { "row": 3, "col": 7, "health": 1 },
+    { "row": 3, "col": 6, "health": 1, "powerUp": "multiBall" },
+
+    { "row": 4, "col": 7, "health": 1 },
+    { "row": 4, "col": 3, "health": 1, "powerUp": "multiBall" },
+
+    { "row": 5, "col": 1, "health": 1 },
+    { "row": 5, "col": 2, "health": 1 },
+    { "row": 5, "col": 4, "health": 1, "powerUp": "multiBall" },
+    { "row": 5, "col": 6, "health": 1 },
+    { "row": 5, "col": 7, "health": 1 }
+  ]
+}

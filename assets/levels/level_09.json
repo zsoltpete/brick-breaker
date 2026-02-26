@@ -1,0 +1,46 @@
+{
+  "id": 9,
+  "backgroundId": 8,
+  "bricks": [
+    { "row": 0, "col": 1, "health": 1 },
+    { "row": 0, "col": 2, "health": 1 },
+    { "row": 0, "col": 3, "health": 1 },
+    { "row": 0, "col": 4, "health": 1, "powerUp": "slowBall" },
+    { "row": 0, "col": 5, "health": 1 },
+    { "row": 0, "col": 6, "health": 1 },
+
+    { "row": 1, "col": 0, "health": 1 },
+    { "row": 1, "col": 2, "health": 1 },
+    { "row": 1, "col": 3, "health": 1 },
+    { "row": 1, "col": 4, "health": 1 },
+    { "row": 1, "col": 5, "health": 1, "powerUp": "multiBall" },
+    { "row": 1, "col": 7, "health": 1 },
+
+    { "row": 2, "col": 0, "health": 1 },
+    { "row": 2, "col": 1, "health": 1 },
+    { "row": 2, "col": 3, "health": 1 },
+    { "row": 2, "col": 4, "health": 1 },
+    { "row": 2, "col": 5, "health": 1 },
+    { "row": 2, "col": 6, "health": 1, "powerUp": "ghostBall" },
+
+    { "row": 3, "col": 1, "health": 1 },
+    { "row": 3, "col": 2, "health": 1 },
+    { "row": 3, "col": 3, "health": 1 },
+    { "row": 3, "col": 4, "health": 1 },
+    { "row": 3, "col": 5, "health": 1, "powerUp": "slowBall" },
+    { "row": 3, "col": 7, "health": 1 },
+
+    { "row": 4, "col": 0, "health": 1 },
+    { "row": 4, "col": 2, "health": 1 },
+    { "row": 4, "col": 3, "health": 1 },
+    { "row": 4, "col": 4, "health": 1 },
+    { "row": 4, "col": 5, "health": 1, "powerUp": "multiBall" },
+    { "row": 4, "col": 7, "health": 1 },
+
+    { "row": 5, "col": 1, "health": 1 },
+    { "row": 5, "col": 3, "health": 1 },
+    { "row": 5, "col": 4, "health": 1 },
+    { "row": 5, "col": 5, "health": 1 },
+    { "row": 5, "col": 6, "health": 1, "powerUp": "ghostBall" }
+  ]
+}

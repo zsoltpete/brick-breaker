@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter analyze:*)",
+      "Bash(flutter test:*)",
+      "Bash(flutter pub get:*)",
+      "Bash(flutter pub:*)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); pu=[b for b in d[''''bricks''''] if b.get\\(''''powerUpType''''\\)]; print\\(f''''id={d[\"\"id\"\"]} bricks={len\\(d[\"\"bricks\"\"]\\)} power-ups={len\\(pu\\)}''''\\); [print\\(f''''  row={b[\"\"row\"\"]} col={b[\"\"col\"\"]} type={b[\"\"powerUpType\"\"]}''''\\) for b in pu]\")",
+      "Bash(done)",
+      "Bash(for f in /Users/zsoltpete/CodeYard/BrickBreaker/assets/levels/level_0{1,2,3}.json; do\n  echo -n \"$\\(basename $f\\): \"\n  python3 -c \"\nimport sys, json, collections\nd = json.load\\(open\\('$f'\\)\\)\ntypes = collections.Counter\\(b.get\\('powerUp'\\) for b in d['bricks'] if b.get\\('powerUp'\\)\\)\nprint\\(f'types={dict\\(types\\)} → {len\\(types\\)} féle'\\)\n\"\ndone)",
+      "Bash(flutter run 2>&1 | head -5)",
+      "Bash(flutter devices 2>&1 | grep -v \"^$\")",
+      "Bash(find /Users/zsoltpete/CodeYard/BrickBreaker -name \"pubspec.yaml\" | head -1 | xargs cat)",
+      "Bash(find ~/.pub-cache -path \"*flutter_soloud*\" -name \"flutter_soloud.dart\" 2>/dev/null | head -3)",
+      "Bash(find /Users/zsoltpete/.pub-cache -path \"*/flame_bloc/src/flame_bloc_listenable.dart\" 2>/dev/null | head -5)",
+      "mcp__ide__getDiagnostics"
+    ]
+  }
+}
